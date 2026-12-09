@@ -59,7 +59,7 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:30:35.659Z  
+**Submitted:** 2026-12-09T14:30:45.002Z  
 
 ```c_cpp
 #include <stdio.h>
